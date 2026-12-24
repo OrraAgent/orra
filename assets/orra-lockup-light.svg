@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 138 44" width="138" height="44" role="img" aria-label="Orra">
+  <!-- Wordmark 'orra' for light backgrounds. Node uses volt-700 for visibility on white. -->
+  <g fill="none" stroke="#121513" stroke-width="6.5">
+    <circle cx="32" cy="32" r="16" stroke-dasharray="24.18 14 24.18 7 24.18 7" transform="rotate(203.34 32 32)"/>
+    <path d="M61.5 51.25 V30 A14 14 0 0 1 75.5 16"/>
+    <path d="M85.75 51.25 V30 A14 14 0 0 1 99.75 16"/>
+    <circle cx="126" cy="32" r="16"/>
+    <path d="M142 12.75 V51.25"/>
+  </g>
+  <circle cx="43.31" cy="20.69" r="4" fill="#6A8F12"/>
+</svg>

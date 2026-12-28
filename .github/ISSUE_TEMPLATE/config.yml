@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Orra guides
+    url: https://orraagent.com/guides/
+    about: Learn how to pair program, share a result or review a diff.
+  - name: Private help
+    url: https://github.com/OrraAgent/orra/blob/main/SUPPORT.md
+    about: Find the private support address for account and billing questions.

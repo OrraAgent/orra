@@ -1,13 +1,64 @@
-# orra
+<p align="center">
+  <a href="https://orraagent.com/">
+    <img src="assets/og-multiplayer.png" width="100%" alt="Orra — a multiplayer AI IDE. In a group chat, Maya asks Claude to fix a login loop and Leo can review the diff.">
+  </a>
+</p>
 
-**Multiplayer AI IDE.** Run Claude, Codex and Grok agents side by side, @mention them in group chats with your friends, and finished work lands in the thread.
+<p align="center">
+  <a href="https://orraagent.com/download/"><strong>Download Orra</strong></a> &nbsp;·&nbsp;
+  <a href="https://orraagent.com/media/hero-checkout-fix.mp4">Watch the 16s demo</a> &nbsp;·&nbsp;
+  <a href="docs/tour.md">Product tour</a> &nbsp;·&nbsp;
+  <a href="https://orraagent.com/changelog/">What's new</a>
+</p>
 
-- Free, with no limits. Works with your Claude, ChatGPT or Grok plan, or free models. No token bills.
-- Your data stays on your computer. Model requests go straight to the provider you chose.
-- macOS 13+ (Apple Silicon and Intel), Windows 10+ x64, Linux x64.
+Bring **Claude Code, Codex and Grok** into a group chat with a friend. You can each mention your own agents by name. When an agent proposes a change, you can review the diff together in the same thread.
 
-**Download:** https://orraagent.com/download/
+Orra runs on **macOS, Windows and Linux**. The app is free. Use a supported AI plan or choose a free model. Your provider's usage limits still apply.
 
-Changelog: https://orraagent.com/changelog/ · X: [@orra_agent](https://x.com/orra_agent) · Support: Telegram @OrraAgent
+## Try the $50 checkout bug
 
-Source code is coming to this repository. Star it to follow along.
+A customer adds exactly $50 to their cart. The store promises free shipping, but checkout still adds a fee.
+
+> **You** · `@Dev` Reproduce this with a failing test. Make the smallest fix and show us the diff.
+
+```diff
+- return totalCents > 5000
++ return totalCents >= 5000
+```
+
+> **Your friend** · What if a $5 coupon brings a $54.99 cart down to $49.99?
+
+The discounted total is one cent below the threshold, so shipping should still cost extra. [Run the example with your agent](docs/first-review.md) or [try a coding challenge in your browser](https://orraagent.com/pair/#playlist).
+
+## Get started
+
+1. **[Install Orra](docs/install.md)** and sign in. Pick a model and open an agent chat.
+2. **[Invite a friend](docs/tour.md#work-with-a-friend)** or start solo. Ask one agent to write a test and another to review the change.
+3. **[Continue on another computer](docs/computers.md)** by opening the same agent under its computer and Space. Its files stay on the host.
+
+<details>
+<summary><strong>See how a lead agent hands off work</strong></summary>
+
+In this example, a researcher reads customer feedback and a writer drafts an announcement. The lead combines both replies and asks before publishing.
+
+[![Orra Lead collects replies from Researcher and Author in one conversation](assets/team.png)](docs/tour.md#give-agents-different-jobs)
+
+</details>
+
+## Guides and support
+
+- [Use Claude Code and Codex together](https://orraagent.com/guides/use-claude-code-and-codex-together/)
+- [Give parallel agents separate Git worktrees](https://orraagent.com/guides/git-worktrees-for-ai-agents/)
+- [Review a change with a friend](https://orraagent.com/guides/share-ai-agent-result/)
+
+**Need help?** [Report a bug or suggest a feature](https://github.com/OrraAgent/orra/issues/new/choose). For account questions, [contact support privately](SUPPORT.md).
+
+This repository contains Orra’s public documentation and issue tracker. The desktop source code is private.
+
+<p align="center">
+  <a href="https://orraagent.com/">Website</a> &nbsp;·&nbsp;
+  <a href="https://orraagent.com/privacy/">Privacy</a> &nbsp;·&nbsp;
+  <a href="https://orraagent.com/terms/">Terms</a> &nbsp;·&nbsp;
+  <a href="https://x.com/orra_agent">X</a> &nbsp;·&nbsp;
+  <a href="https://t.me/OrraAgent">Telegram</a>
+</p>

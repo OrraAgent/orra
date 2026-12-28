@@ -1,0 +1,48 @@
+name: Report a bug
+description: Show us how to reproduce a problem in Orra.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use sample data and omit private conversations, credentials, personal details and raw logs.
+        For account or billing help, [email support](mailto:support@orroagent.run) instead.
+  - type: input
+    id: version
+    attributes:
+      label: Orra version
+      description: Include both versions if you use two computers.
+      placeholder: "0.2.70"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and device
+      placeholder: "Laptop running macOS 15 on Apple silicon, desktop running Windows 11 x64"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start with the screen you opened. Label computers as Laptop or Desktop.
+      placeholder: |
+        1. Open a chat with a test agent.
+        2. Switch to another Space.
+        3. Return to the first chat.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the exact error if you can share it safely.
+    validations:
+      required: true

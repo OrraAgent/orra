@@ -1,0 +1,27 @@
+name: Suggest a feature
+description: Tell us what you want to do in Orra and where you get stuck.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public discussion. Use examples without personal information, private code or credentials.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe a specific task and who is involved.
+    validations:
+      required: true
+  - type: textarea
+    id: obstacle
+    attributes:
+      label: Where do you get stuck today?
+      description: Tell us about any workaround you use.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a good result look like?
+      description: An example is enough. A design or technical plan is optional.

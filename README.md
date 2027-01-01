@@ -30,6 +30,19 @@ A customer adds exactly $50 to their cart. The store promises free shipping, but
 
 The discounted total is one cent below the threshold, so shipping should still cost extra. [Run the example with your agent](docs/first-review.md) or [try a coding challenge in your browser](https://orraagent.com/pair/#playlist).
 
+## Why did New Year’s Day move?
+
+You and a friend share an all-day event. In Warsaw it shows up on January 1. In Los Angeles it shows up on December 31. Can you spot the bug?
+
+```js
+const day = new Date('2027-01-01')
+for (const timeZone of ['Europe/Warsaw', 'America/Los_Angeles']) {
+  console.log(timeZone, day.toLocaleDateString('en-US', { timeZone }))
+}
+```
+
+[Test three fixes in your browser](https://orraagent.com/pair/?utm_source=github&utm_medium=referral&utm_campaign=pair-calendar&utm_content=readme-play#calendar) or [try it together in Orra](https://orraagent.com/download/?utm_source=github&utm_medium=referral&utm_campaign=pair-calendar&utm_content=readme-date). Ask Claude to reproduce the bug. Have your friend ask Codex for a fix in the same group chat. Does the fix still work in Kiritimati, 14 hours ahead of UTC?
+
 ## Get started
 
 1. **[Install Orra](docs/install.md)** and sign in. Pick a model and open an agent chat.
